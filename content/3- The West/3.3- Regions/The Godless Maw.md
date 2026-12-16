@@ -1,0 +1,26 @@
+---
+tags:
+  - Region
+---
+([[Build Togethers|675]], [[index|What Lies West]])
+
+"Ne'er afore hath mortal men nor woman wandered as deep, as gone from surface as with the delving into such a pit. A gnarled, toothy grin in the dunes open and yawning wide to appease to curious minds and swallow them deep, deep into its waiting gullet. Might you climb back out? Yes, of course. Will your soul, though, come with? The very question existing should give you pause afore entry."
+
+-Ashkram Who Speaks Strange, [[Scholars|scholar]] and [[Adventurers|adventurer]]
+
+The Godless Maw is a [[All Regions of The West|region]] of [[The West]] characterized by a giant open rift in the earth that's edge lies beyond the very horizon. Even if the horrid Tyrant Sun is directly overhead no light will penetrate far into the dense, fog-like darkness that veils the depths below against prying eyes. Near the hole many derelict wooden structures rest sandblasted and ruined, teetering on the edge of the literal abyss. Inside of these buildings some adventurers claim they have found the still intact skeletons of ancient peoples, though never have these claims been officially proven. If true, it either suggest some sort of time distortion is present to have preserved the fragile bones for so long, or that the inhabitants died far more recently. Without research it is impossible to tell, assuming that they aren't all habitual liars anyways.
+
+While during my expedition into [[The West]] I *did* come upon The Maw with Harold Green's party he assured me it wasn't worth entering, and we merely examined the outskirts for several days- which was... weird to say the least. Because of the effects caused by the [[Cardinal Sickness]], The Maw's shape, distance from us and even the angle from which we walked along it from frequently changed. Between glances it would go from my right side to my left, or even from a few hundred feet away to nearly slipping and falling into as it as in a mere blink I was balancing along a cliff face and staring straight down. Harold says that we're safe for the most part, as he and his party believe that The [[Cardinal Sickness]]' grasp over space isn't literal.
+
+They have a somewhat compelling belief that [[The West]]'s disturbance over navigation is purely mental, and that when something moves and you don't notice it is because you yourself subconsciously moved and then finally noticed something was wrong. They think that The West turns off something in your brain and reenables it occasionally, or more likely loses it's grip on the mind. Whatever the case it remains jarring, suddenly finding yourself a step away from a horrible death.
+
+We found, at several points during our travel around the perimeter, large wooden or stone staircases descending down into the darkness. At one stopping we even saw, and waved, to a group of adventurers who were descending down into the fog. Girtz, of all people, called them idiots. It is relatively common knowledge that few ever emerge from The Maw as sane people. There is a story of one such man- Hugo Vrass- who walked all the way back to [[The City of Wyrms]] alone, with blood caked on his mouth. When he saw the guards at [[The Onyx Archway]] he ran at them with all his strength and leapt at them like a feral hound.
+
+He went mad, and after detaining him and interviewing him the officers found that he had consumed his old party down to the bone- his words. Some scholars tried to cure his ailment, but without the source of the curse it's impossible to say how to even begin to decode it. Like other victims of The Maw's madness Hugo was found to be plagued by mycelial growths in his cranium, which was the sole evidence to the source of his predicament.
+
+Girtz told me that that very madness is what killed his own father twenty years ago, and its the reason he became an adventurer- to revitalize his family legacy after his patriarch went on a slaughter spree. A good enough reason of any, I suppose, but the point stands that the pit from hell is known for breaking mortal minds, and yet people still descend every day into it's infinite vastness. And the reason as to why is the same as why people first wandered West at all.
+## [[The Calling]].
+
+The arcane pull to [[The West]] originates from this very pit, I can feel it. A nagging sense at the back of my neck to delve into it. There is an infinite well of curiosity that only builds up the longer you remain in proximity. A stabbing urge to take 'just a peek' and then leave, but leaving never comes. I want answers as much as any other, but for 60 years nobody has ever come out of that hole with anything more than 'its full of the dead' or 'there's a lot of fungi.' I will not take a single step into that Maw, I refuse to, and so do my companions. Sure, some come back sane but more often than not they **don't**.
+
+So I simply say that, for now at least, it isn't worth it. And unless we are forced down there for some divine reason it never will be, not in a million years.

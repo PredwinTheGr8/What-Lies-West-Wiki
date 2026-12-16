@@ -4,7 +4,7 @@ tags:
   - Magic
   - BT
 ---
-([[Build Togethers|334]], What Lies West?)
+-([[Build Togethers|334]], What Lies West?)
 
 "We had lost her a while back, she wandered away to scout some ruins. We looked for weeks, back and forth from [[The City of Wyrms|The City]]. Finally, we had found a ruin near where she said she'd gone to, inside of it was this awful thorn-covered bramble. We looked deep into those ruins, and we found her- suspended in the air by root-tendrils, a gaunt carcass but it was her- her armor, her patchy, red hair... Then... she looked up at us, hollow eyes filled with green, pulsing tumors. Gods preserve us, I couldn't make it back to the City fast enough, I was too [[Cardinal Sickness|Sick]] to move faster than I had already been. It felt like ages before I was safe, before everything stopped itching."
 

@@ -18,7 +18,6 @@ Two or more Aberrant Isopods makes a Freakshow.
 ### [[Abominations]]-
 
 A group of two or more Abominations is known as a Botch of Abominations.
-
 ### [[Adamant Reapers]]-
 
 A group of three or more Adamant Reapers is known as a Rough.
@@ -121,6 +120,9 @@ A group of five Fog Men makes an Insmouth of Fog Men.
 ### [[Gallium Worms]]-
 
 An excessive amount of Gallium Worms is called a Stench.
+### [[Geoms]]-
+
+A group of five Geoms would be called a Rite
 ### [[Ghouls]]-
 
 A group of five or more Ghouls is known as a Horde of Ghouls.
@@ -169,6 +171,9 @@ A group of two or more Killfreaks is known Wail of Killfreaks.
 # [[The Knights in Yellow]]-
 
 A group of three or more Knights is known as an Execution of Knights.
+### [[Lava Elementals]]-
+
+Three or more Lava Elementals to a Volcano.
 ### [[Liches]]-
 
 Two or more Liches makes a Coven of Liches.
@@ -220,6 +225,9 @@ A group of three or more Perfections is known as a Pageant of Perfections.
 ### [[Quilbeasts]]-
 
 A herd of twelve or more Quilbeasts is known as a Perforation of Quilbeasts.
+### [[Rancor Glyphs]]-
+
+Three of more Rancor Glyphs in one locations is coequally known as a Coalescence.
 ### [[Reek-Sheep]]-
 
 A herd of wild Reek-Sheep is known as a Vile of Reek-Sheep. Domesticated Herds are called thus- Herds.
@@ -266,6 +274,9 @@ A group of two or more Snitches is known as a.... as a Fuckening of Snitches. Ad
 ### [[Spectotums]]-
 
 A grouping of Spectotums is known as a Wailing of Spectotums.
+### [[Swamp Hulks]]-
+
+Two or more Swamp Hulks creates a Grove.
 ### [[Tanracks]]-
 
 A group of five or more Tanracks makes a Tannin of Tanracks.
@@ -293,6 +304,8 @@ A hive of Vren without [[Vell Beetles]] is known as a Thrum of Vren. A hive with
 ### [[Walking Bastions]]-
 
 A group of three or more Walking Bastions makes a Palisade.
+### [[Warhelms]]-
+A group of five or more Warhelms makes a Heave.
 ### [[Warp Beasts]]-
 
 A pack of Warp Beasts is collectively known as a Phantasm of Warp Beasts.

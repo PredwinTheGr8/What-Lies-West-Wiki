@@ -1,3 +1,7 @@
+---
+tags:
+  - Narrative
+---
 
 
 I dreamt of a memory last night. A memory that I don't own, it doesn't belong to me.

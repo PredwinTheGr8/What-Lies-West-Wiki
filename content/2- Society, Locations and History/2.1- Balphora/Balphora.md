@@ -61,3 +61,5 @@ The Westmarch Hills are the second smallest region- just above the Prairie of Wy
 The Westmarch Hills are home to many wild bison and mammoths like most of [[The Lawless North]] and [[The Blackwood]]. This has made room for settlers to tame some of the beasts and use them to plow fields and drag carts.
 
 #### All of these regions are constantly under extreme traffic as more and more [[Adventurers|adventurers]], farmers, smiths and [[Scholars]] make their way across the [[Ocean Magnamous]] to [[Balphora]]- or rather, to [[The West]].
+
+![[Pasted image 20261207152836.png]]

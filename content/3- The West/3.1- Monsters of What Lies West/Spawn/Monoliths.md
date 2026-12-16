@@ -1,6 +1,7 @@
 ---
 tags:
   - Eldritch
+  - Monster
 ---
 "The Bishop incants the gleamers thoughts with its very own. Deafen the earless. Suffer not the music of the well beneath. Drown the fish. Pin down its many infinities with your own deep within. Sanguinate the veinless. Scream loud, that the bishop may know the cry of your war and then in and of itself as a result know fear. Hang the neckless."
 
@@ -28,7 +29,7 @@ A Monolith that comes to favor violence might search for better tools to do such
 
 Finally, the most horrid of mutations occurs out of pure, unrelenting hate. If a Monolith has survived deadly encounters with [[Adventurers|adventurers]], where the explorers used iron and salt to beat the monster back it may become wrathful and in constant pain. It will relentlessly hunt down Adventurers and consume their souls to quell its anger in vain. It will douse its raging flame with blood, it will quench its thirst, its malice, with screams.
 
-It will become an [[Obliterator]]. An impossible foe that will have to wait its turn to be spoken of, but know that as of my expedition... I have known one's wrath personally.
+It will become an [[Obliterators]]. An impossible foe that will have to wait its turn to be spoken of, but know that as of my expedition... I have known one's wrath personally.
 
 In combat against a Monolith iron and or salt is a necessity. They cannot bleed without eithers presence, and will never die unless one or the other is used to snuff out its life. Do not get grabbed by the creature, lest it drag you away screaming. Do not let its words bury themselves in your mind, lest you laugh with madness. Do not let one so much as touch you, only a grazing claw is all it takes to become marked.
 

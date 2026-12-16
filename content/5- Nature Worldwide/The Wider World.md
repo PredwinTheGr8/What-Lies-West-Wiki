@@ -1,6 +1,18 @@
 ---
 tags:
   - Other
+  - META
 ---
+# META, NO SPOILERS
 
-While the world at large has no true name, most simply call it, "The Wider World" as a blanket term to refer to things beyond what is mapped. Like [[What Lies West]] and what is beyond [[Hivewaste|Hivewaste.]]
+[[Maernos]], the world [[index|What Lies West]] occurs in. Maernos has two major satellites; [[The Many Named Moon]] and [[Houll's Comet]]. The latter of the two is barely orbiting Maernos and largely remains a decent distance away before returning to high orbit once every two years, creating a blue flaming streak in the sky worshipped by [[Dwarves]] as the recurring event of [[Houll The Stormbearer|The Stormbearer's]] ascendance to godhood.
+
+Furthermore is Maernos' sun- known most commonly as 'The Light of [[Orpheus]].' Inside of [[The West]] it is belief that the Sun is a different one than the one outside of it- and is instead called 'The Tyrant Sun.' This superstition is based on most mortals not understanding that a lack of air moisture makes the area hotter- they just blame the what-seems-to-be hotter sun for it all and give it a different name because 'Orpheus is too merciful' to burn people thus. This has extended into academics as well, with some [[Scholars|scholars]] like [[Andrich Cain Hyresh]] using the term 'Tyrant Sun' with genuine sincerity despite knowing the scientific truth.
+
+Finally there are several Planets within Maernos' solar system; Reagas, Tristram and Andrea, Riftbearer and then finally The Watcher. Reagas is the closest to Maernos' sun and is essentially an analogue for Mercury in our world. It is dry, barren and of no interest to anyone. Maernos is after Reagas and is actually barely inside the 'Goldilocks Zone,' kept stable by the two [[Polar Gates]] at it's northern and southern tips. Without them Maernos would be scorched by the astral wrath of its own sun. [[Tristram]], named after the very same Saint of [[Orpheus]] shares a close space with another planet named Andrea, who is a figure from Orphean mythos who is said to have tried to deceive the legendary hero himself into abandoning godhood and leaving ancient Maernos to its fate at the hands of [[The Four]].
+
+Tristram, the planet, is being ripped apart by Andrea's gravity. It can be seen on a dark night from Maernos as a distant red light from Tristram's core 'fighting to the death' as some say. The modern [[Church of Orpheus]] instead calls the smaller planet 'The Reluctant' as Tristram was largely de-canonized in modern day by [[Vicar Friedrich Von Müller]]. Andreas name is still kept as-is as she is though, as she remains a hated figure in the mythology.
+
+Riftbearer is a large Gas Giant, who's name comes from a large storm along its north pole that resembles a large scar. During [[The Unfeathering]], once night rolls around this storm glows a very bright green color that dimly lights up all of Maernos. Nobody understands why this occurs, but nobody thinks its for any reason good for Mortal-kinds future.
+
+Finally is The Watcher, another Gas Giant. The Watcher is a dense, black sphere of potassium gas that absorbs 99% of the light that enters it. It wasn't until the invention of the telescope that The Watcher was ever discovered it, and the myths surrounding it are sparse as only the academic world really knows of it's presence. During [[The Unfeathering]] The Watcher completely disappears from all visible spectrums of light- though inhabitants of Maernos simply think it actually dissapears. It reappears several weeks to a month later into visible light, though it can take time to find again as it's nature as nearly invisible to the naked eye make locating it in space difficult.
